@@ -1,0 +1,10 @@
+{
+  "id": "heading-duplicate-detector",
+  "name": "超级大纲",
+  "minAppVersion": "1.0.0",
+  "description": "检测库中的重复/相似大纲标题，对比正文差异，智能合并去重。",
+  "author": "li228398",
+  "isDesktopOnly": false,
+  "version": "1.0.0",
+  "authorUrl": "https://github.com/li228398"
+}
